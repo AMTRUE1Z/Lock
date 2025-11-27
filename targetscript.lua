@@ -1,0 +1,229 @@
+local main = Instance.new("Frame")
+local mainBorder = Instance.new("Frame")
+local innerMain = Instance.new("Frame")
+local innerMainBorder = Instance.new("Frame")
+local Image = Instance.new("ImageLabel")
+local Name = Instance.new("TextLabel")
+local Health = Instance.new("TextLabel")
+local Sheild = Instance.new("TextLabel")
+local TP = Instance.new("ImageLabel")
+local buttonInner = Instance.new("ImageLabel")
+local realButton = Instance.new("TextButton")
+local AimView = Instance.new("ImageLabel")
+local buttonInner_2 = Instance.new("ImageLabel")
+local realButton_2 = Instance.new("TextButton")
+local View = Instance.new("ImageLabel")
+local buttonInner_3 = Instance.new("ImageLabel")
+local realButton_3 = Instance.new("TextButton")
+local Fling = Instance.new("ImageLabel")
+local buttonInner_4 = Instance.new("ImageLabel")
+local realButton_4 = Instance.new("TextButton")
+
+--Properties:
+
+main.Name = "main"
+main.Parent = game.ReplicatedStorage
+main.AnchorPoint = Vector2.new(0.5, 0.5)
+main.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+main.BorderColor3 = Color3.fromRGB(15, 15, 15)
+main.Position = UDim2.new(0.680000007, -556, 0.5, 67)
+main.Size = UDim2.new(1, -20, 0, 230)
+
+mainBorder.Name = "mainBorder"
+mainBorder.Parent = main
+mainBorder.AnchorPoint = Vector2.new(0.5, 0.5)
+mainBorder.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+mainBorder.BorderColor3 = Color3.fromRGB(73, 63, 73)
+mainBorder.Position = UDim2.new(0.5, 0, 0.5, 0)
+mainBorder.Size = UDim2.new(1, 0, 1, 0)
+
+innerMain.Name = "innerMain"
+innerMain.Parent = main
+innerMain.AnchorPoint = Vector2.new(0.5, 0.5)
+innerMain.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+innerMain.BorderColor3 = Color3.fromRGB(15, 15, 15)
+innerMain.Position = UDim2.new(0.5, 0, 0.5, 0)
+innerMain.Size = UDim2.new(1, -14, 1, -14)
+
+innerMainBorder.Name = "innerMainBorder"
+innerMainBorder.Parent = innerMain
+innerMainBorder.AnchorPoint = Vector2.new(0.5, 0.5)
+innerMainBorder.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+innerMainBorder.BorderColor3 = Color3.fromRGB(73, 63, 73)
+innerMainBorder.Position = UDim2.new(0.5, 0, 0.5, 0)
+innerMainBorder.Size = UDim2.new(1, 0, 1, 0)
+
+Image.Name = "Image"
+Image.Parent = innerMainBorder
+Image.Active = true
+Image.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+Image.BorderColor3 = Color3.fromRGB(73, 63, 73)
+Image.Position = UDim2.new(0, 15, 0, 15)
+Image.Size = UDim2.new(0, 80, 0, 80)
+
+Name.Name = "Name"
+Name.Parent = innerMainBorder
+Name.Active = true
+Name.BackgroundTransparency = 1.000
+Name.Position = UDim2.new(0, 102, 0, 15)
+Name.Size = UDim2.new(0, 100, 0, 10)
+Name.Text = "Name: N/A"
+Name.TextColor3 = Color3.fromRGB(185, 185, 185)
+Name.TextXAlignment = Enum.TextXAlignment.Left
+
+Health.Name = "Health"
+Health.Parent = innerMainBorder
+Health.Active = true
+Health.BackgroundTransparency = 1.000
+Health.Position = UDim2.new(0, 102, 0, 50)
+Health.Size = UDim2.new(0, 100, 0, 10)
+Health.Text = "Health: N/A"
+Health.TextColor3 = Color3.fromRGB(69, 185, 32)
+Health.TextXAlignment = Enum.TextXAlignment.Left
+
+Sheild.Name = "Sheild"
+Sheild.Parent = innerMainBorder
+Sheild.Active = true
+Sheild.BackgroundTransparency = 1.000
+Sheild.Position = UDim2.new(0, 102, 0, 85)
+Sheild.Size = UDim2.new(0, 100, 0, 10)
+Sheild.Text = "Sheild: N/A"
+Sheild.TextColor3 = Color3.fromRGB(43, 138, 217)
+Sheild.TextXAlignment = Enum.TextXAlignment.Left
+
+TP.Name = "TP"
+TP.Parent = innerMainBorder
+TP.Active = true
+TP.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+TP.BorderColor3 = Color3.fromRGB(20, 20, 20)
+TP.Position = UDim2.new(0.035488002, 0, 0.5, 0)
+TP.Selectable = true
+TP.Size = UDim2.new(0, 50, 0, 18)
+TP.Image = "rbxassetid://2454009026"
+TP.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+buttonInner.Name = "buttonInner"
+buttonInner.Parent = TP
+buttonInner.Active = true
+buttonInner.AnchorPoint = Vector2.new(0.5, 0.5)
+buttonInner.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+buttonInner.BorderColor3 = Color3.fromRGB(20, 20, 20)
+buttonInner.Position = UDim2.new(0.5, 0, 0.5, 0)
+buttonInner.Selectable = true
+buttonInner.Size = UDim2.new(1, -4, 1, -4)
+buttonInner.Image = "rbxassetid://2454009026"
+buttonInner.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+realButton.Name = "realButton"
+realButton.Parent = TP
+realButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+realButton.BackgroundTransparency = 1.000
+realButton.Size = UDim2.new(1, 0, 1, 0)
+realButton.ZIndex = 5
+realButton.Font = Enum.Font.Code
+realButton.Text = "Go to"
+realButton.TextColor3 = Color3.fromRGB(147, 145, 147)
+realButton.TextSize = 14.000
+
+AimView.Name = "Aim View"
+AimView.Parent = innerMainBorder
+AimView.Active = true
+AimView.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+AimView.BorderColor3 = Color3.fromRGB(20, 20, 20)
+AimView.Position = UDim2.new(0.347926378, 0, 0.5, 0)
+AimView.Selectable = true
+AimView.Size = UDim2.new(0, 70, 0, 18)
+AimView.Image = "rbxassetid://2454009026"
+AimView.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+buttonInner_2.Name = "buttonInner"
+buttonInner_2.Parent = AimView
+buttonInner_2.Active = true
+buttonInner_2.AnchorPoint = Vector2.new(0.5, 0.5)
+buttonInner_2.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+buttonInner_2.BorderColor3 = Color3.fromRGB(20, 20, 20)
+buttonInner_2.Position = UDim2.new(0.5, 0, 0.5, 0)
+buttonInner_2.Selectable = true
+buttonInner_2.Size = UDim2.new(1, -4, 1, -4)
+buttonInner_2.Image = "rbxassetid://2454009026"
+buttonInner_2.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+realButton_2.Name = "realButton"
+realButton_2.Parent = AimView
+realButton_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+realButton_2.BackgroundTransparency = 1.000
+realButton_2.Size = UDim2.new(1, 0, 1, 0)
+realButton_2.ZIndex = 5
+realButton_2.Font = Enum.Font.Code
+realButton_2.Text = "Aim View"
+realButton_2.TextColor3 = Color3.fromRGB(147, 145, 147)
+realButton_2.TextSize = 14.000
+
+View.Name = "View"
+View.Parent = innerMainBorder
+View.Active = true
+View.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+View.BorderColor3 = Color3.fromRGB(20, 20, 20)
+View.Position = UDim2.new(0.0350000001, 0, 0.634369433, 0)
+View.Selectable = true
+View.Size = UDim2.new(0, 51, 0, 20)
+View.Image = "rbxassetid://2454009026"
+View.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+buttonInner_3.Name = "buttonInner"
+buttonInner_3.Parent = View
+buttonInner_3.Active = true
+buttonInner_3.AnchorPoint = Vector2.new(0.5, 0.5)
+buttonInner_3.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+buttonInner_3.BorderColor3 = Color3.fromRGB(20, 20, 20)
+buttonInner_3.Position = UDim2.new(0.5, 0, 0.5, 0)
+buttonInner_3.Selectable = true
+buttonInner_3.Size = UDim2.new(1, -4, 1, -4)
+buttonInner_3.Image = "rbxassetid://2454009026"
+buttonInner_3.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+realButton_3.Name = "realButton"
+realButton_3.Parent = View
+realButton_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+realButton_3.BackgroundTransparency = 1.000
+realButton_3.Position = UDim2.new(-0.0146808233, 0, 0, 0)
+realButton_3.Size = UDim2.new(0.956895471, 0, 0.899999976, 0)
+realButton_3.ZIndex = 5
+realButton_3.Font = Enum.Font.Code
+realButton_3.Text = "View"
+realButton_3.TextColor3 = Color3.fromRGB(147, 145, 147)
+realButton_3.TextSize = 14.000
+
+Fling.Name = "Fling"
+Fling.Parent = innerMainBorder
+Fling.Active = true
+Fling.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+Fling.BorderColor3 = Color3.fromRGB(20, 20, 20)
+Fling.Position = UDim2.new(0.347926378, 0, 0.634000003, 0)
+Fling.Selectable = true
+Fling.Size = UDim2.new(0, 70, 0, 18)
+Fling.Image = "rbxassetid://2454009026"
+Fling.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+buttonInner_4.Name = "buttonInner"
+buttonInner_4.Parent = Fling
+buttonInner_4.Active = true
+buttonInner_4.AnchorPoint = Vector2.new(0.5, 0.5)
+buttonInner_4.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+buttonInner_4.BorderColor3 = Color3.fromRGB(20, 20, 20)
+buttonInner_4.Position = UDim2.new(0.5, 0, 0.5, 0)
+buttonInner_4.Selectable = true
+buttonInner_4.Size = UDim2.new(1, -4, 1, -4)
+buttonInner_4.Image = "rbxassetid://2454009026"
+buttonInner_4.ImageColor3 = Color3.fromRGB(29, 29, 29)
+
+realButton_4.Name = "realButton"
+realButton_4.Parent = Fling
+realButton_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+realButton_4.BackgroundTransparency = 1.000
+realButton_4.Size = UDim2.new(1, 0, 1, 0)
+realButton_4.ZIndex = 5
+realButton_4.Font = Enum.Font.Code
+realButton_4.Text = "Fling"
+realButton_4.TextColor3 = Color3.fromRGB(147, 145, 147)
+realButton_4.TextSize = 14.000
